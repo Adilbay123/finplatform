@@ -2,6 +2,9 @@
 
 Платформа учёта личных финансов: веб-приложение, Android-приложение (APK) и PWA для iPhone с общей облачной базой данных.
 
+- **Сайт:** https://finplatform-orpin.vercel.app (Vercel, обновляется при каждом push в `main`)
+- **APK:** вкладка [Actions](https://github.com/Adilbay123/finplatform/actions) → последняя успешная сборка → Artifacts → `FinPlatform-apk`
+
 ## Возможности
 
 - Регистрация, вход, выход, восстановление пароля по email
