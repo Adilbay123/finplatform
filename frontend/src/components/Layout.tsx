@@ -11,6 +11,7 @@ import { FinanceProvider, useFinance } from '../hooks/useFinance';
 import { useToast } from '../hooks/useToast';
 import { TransactionForm } from './TransactionForm';
 import { useLang } from '../i18n';
+import { APP_NAME, BrandMark } from '../brand';
 import { voiceSupported } from '../lib/voice';
 import { Button, IconButton, cx } from './ui';
 import { tr } from '../i18n';
@@ -38,8 +39,8 @@ const adminNav: NavItem[] = [
 function Logo({ compact, responsive }: { compact?: boolean; responsive?: boolean }) {
   return (
     <div className="flex items-center gap-2.5">
-      <div className="flex h-9 w-9 items-center justify-center rounded-[10px] bg-brand text-lg font-bold text-ink-on-brand">₽</div>
-      {!compact && <span className={cx('text-[17px] font-semibold tracking-tight', responsive && 'hidden min-[420px]:inline')}>ФинПлатформа</span>}
+      <BrandMark size={36} />
+      {!compact && <span className={cx('text-[17px] font-semibold tracking-tight', responsive && 'hidden min-[420px]:inline')}>{APP_NAME}</span>}
     </div>
   );
 }

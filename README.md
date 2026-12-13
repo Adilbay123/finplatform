@@ -1,5 +1,8 @@
-# ФинПлатформа
+# Тыйын
 
+<img src="frontend/src/brand/logo.svg" width="72" alt="Логотип Тыйын: кошелёк со знаком сома">
+
+«Тыйын» (ранее рабочее название — ФинПлатформа). 
 Платформа учёта личных финансов: веб-приложение, Android-приложение (APK) и PWA для iPhone с общей облачной базой данных.
 
 - **Сайт:** https://finplatform-orpin.vercel.app (Vercel, обновляется при каждом push в `main`)
@@ -32,6 +35,10 @@
 | База данных | PostgreSQL в Supabase (бесплатный тариф), Supabase Auth, Row Level Security |
 | Мобильная версия | Capacitor 9 (Android APK), PWA (iPhone); плагины: распознавание речи, биометрия, жизненный цикл приложения |
 | Дизайн | Figma — [ФинПлатформа — Design System & UI](https://www.figma.com/design/21lh0e5uadpl1252cCYKH2) |
+
+## Логотип и название
+
+Логотип — кошелёк со знаком сома (⃀). Единственный источник — `frontend/src/brand/logo.svg`; после его замены выполните `cd scripts && python3 generate_icons.py && python3 generate_android_res.py`. Название задаётся в `frontend/src/brand/index.tsx` (`APP_NAME`), `index.html`, `manifest.webmanifest`, `capacitor.config.ts` и `android/.../values/strings.xml`.
 
 ## Структура
 

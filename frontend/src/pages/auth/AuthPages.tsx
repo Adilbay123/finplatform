@@ -3,6 +3,7 @@ import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import { z } from 'zod';
 import { Lock, Mail, User, CheckCircle2, BarChart3, ShieldCheck, Smartphone, Send } from 'lucide-react';
 import { RESEND_CODES } from '../../lib/authErrors';
+import { APP_NAME, BrandMark } from '../../brand';
 import { AppError } from '../../repositories';
 import { api } from '../../repositories';
 import { useAuth } from '../../hooks/useAuth';
@@ -31,8 +32,8 @@ function AuthLayout({ title, subtitle, children, footer }: { title: string; subt
         <div className="absolute -right-40 -top-40 h-[560px] w-[560px] rounded-full bg-white/[.07]" />
         <div className="absolute -bottom-32 right-20 h-[340px] w-[340px] rounded-full bg-white/[.06]" />
         <div className="relative flex items-center gap-3">
-          <div className="flex h-11 w-11 items-center justify-center rounded-[12px] bg-white text-xl font-bold text-brand">₽</div>
-          <span className="text-xl font-semibold">{tr('ФинПлатформа')}</span>
+          <BrandMark size={44} className="rounded-[12px] ring-2 ring-white/70" />
+          <span className="text-xl font-semibold">{APP_NAME}</span>
         </div>
         <div className="relative max-w-lg">
           <h2 className="text-[40px] font-bold leading-[48px] tracking-tight">{tr('Все ваши деньги — в одном месте')}</h2>
@@ -43,14 +44,14 @@ function AuthLayout({ title, subtitle, children, footer }: { title: string; subt
             <li className="flex items-center gap-3"><ShieldCheck className="h-5 w-5" />{tr('Ваши данные видите только вы')}</li>
           </ul>
         </div>
-        <p className="relative text-sm text-white/60">© {new Date().getFullYear()} {tr('ФинПлатформа')}</p>
+        <p className="relative text-sm text-white/60">© {new Date().getFullYear()} {APP_NAME}</p>
       </div>
       <div className="flex items-center justify-center px-5 py-10 sm:px-10">
         <div className="w-full max-w-[400px]">
           <div className="mb-6 flex justify-end"><LangSwitch /></div>
           <div className="mb-8 flex items-center gap-2.5 lg:hidden">
-            <div className="flex h-10 w-10 items-center justify-center rounded-[11px] bg-brand text-lg font-bold text-ink-on-brand">₽</div>
-            <span className="text-lg font-semibold">{tr('ФинПлатформа')}</span>
+            <BrandMark size={40} />
+            <span className="text-lg font-semibold">{APP_NAME}</span>
           </div>
           <h1 className="text-[28px] font-bold leading-9 tracking-tight">{title}</h1>
           <p className="mt-2 text-sm text-ink-muted">{subtitle}</p>

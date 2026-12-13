@@ -2,6 +2,7 @@ import { Capacitor } from '@capacitor/core';
 import { BiometryType, NativeBiometric } from '@capgo/capacitor-native-biometric';
 import { storage } from './storage';
 import { tr } from '../i18n';
+import { APP_NAME } from '../brand';
 
 /* Защита приложения блокировкой телефона: отпечаток, лицо или PIN/графический ключ экрана. Только в APK. */
 
@@ -18,7 +19,7 @@ export async function lockAvailable(): Promise<boolean> {
 export async function verifyWithPhoneLock(): Promise<boolean> {
   try {
     await NativeBiometric.verifyIdentity({
-      title: tr('Вход в ФинПлатформу'),
+      title: tr('Вход в {app}', { app: APP_NAME }),
       subtitle: tr('Подтвердите, что это вы'),
       description: tr('Используйте отпечаток пальца, лицо или блокировку экрана'),
       negativeButtonText: tr('Отмена'),

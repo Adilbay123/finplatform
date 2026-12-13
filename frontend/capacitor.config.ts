@@ -2,7 +2,7 @@ import type { CapacitorConfig } from '@capacitor/cli';
 
 const config: CapacitorConfig = {
   appId: 'kg.finplatform.app',
-  appName: 'ФинПлатформа',
+  appName: 'Тыйын',
   webDir: 'dist',
   // Android-проект лежит в корне репозитория: finplatform/android
   android: { path: '../android', allowMixedContent: false },

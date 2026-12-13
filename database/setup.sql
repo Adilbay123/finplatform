@@ -131,7 +131,7 @@ begin
     (new.id, 'Другое', 'expense', '#64748B');
 
   insert into public.notifications (user_id, title, body)
-  values (new.id, 'Добро пожаловать в ФинПлатформу', 'Добавьте первую операцию, чтобы увидеть баланс и статистику.');
+  values (new.id, 'Добро пожаловать в Тыйын', 'Добавьте первую операцию, чтобы увидеть баланс и статистику.');
 
   insert into public.audit_logs (actor_id, actor_email, action, entity, details)
   values (new.id, new.email, 'Регистрация', 'auth', case when first_user then 'Первый пользователь — назначен администратором' else '' end);

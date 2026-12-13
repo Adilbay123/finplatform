@@ -6,6 +6,7 @@ import { api } from '../repositories';
 import { isLockEnabled, verifyWithPhoneLock } from '../lib/appLock';
 import { tr } from '../i18n';
 import { Button } from './ui';
+import { APP_NAME, BrandMark } from '../brand';
 
 const RELOCK_AFTER_MS = 30_000; // повторная проверка, если приложение было свёрнуто дольше 30 секунд
 
@@ -37,8 +38,8 @@ export function AppLock({ children }: { children: ReactNode }) {
   if (!profile || !locked) return <>{children}</>;
   return (
     <div className="fixed inset-0 z-[100] flex flex-col items-center justify-center bg-app px-6 text-center">
-      <div className="mb-6 flex h-16 w-16 items-center justify-center rounded-2xl bg-brand text-2xl font-bold text-ink-on-brand">₽</div>
-      <h1 className="text-xl font-semibold">{tr('ФинПлатформа заблокирована')}</h1>
+      <BrandMark size={64} className="mb-6" />
+      <h1 className="text-xl font-semibold">{tr('{app} заблокирован', { app: APP_NAME })}</h1>
       <p className="mt-2 max-w-xs text-sm text-ink-muted">{tr('Разблокируйте отпечатком пальца, лицом или PIN-кодом телефона')}</p>
       <Button size="lg" icon={Fingerprint} className="mt-8 w-full max-w-xs" loading={busy} onClick={unlock}>{tr('Открыть приложение')}</Button>
       <button className="mt-4 inline-flex items-center gap-1.5 text-sm text-ink-muted hover:text-ink"

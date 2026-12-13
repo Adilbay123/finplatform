@@ -113,7 +113,7 @@ export const localApi: DataApi = {
       };
       db.profiles.push(profile);
       DEFAULT_CATEGORIES.forEach((c) => db.categories.push({ id: uid(), userId: id, ...c }));
-      notify(id, 'Добро пожаловать в ФинПлатформу', 'Добавьте первую операцию, чтобы увидеть баланс и статистику.');
+      notify(id, 'Добро пожаловать в Тыйын', 'Добавьте первую операцию, чтобы увидеть баланс и статистику.');
       log(profile, 'Регистрация', 'auth', profile.role === 'admin' ? 'Первый пользователь — назначен администратором' : '');
       save();
       return { needsConfirm: false };
