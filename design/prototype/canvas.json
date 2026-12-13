@@ -1,0 +1,166 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-13T14:00:24Z"
+ },
+ "title": "Тыйын — кликабельный прототип",
+ "launch": {
+  "view": "canvas"
+ },
+ "pages": [],
+ "boards": {
+  "Main.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "1 · Вход",
+   "is_interactive": true
+  },
+  "Register.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "2 · Регистрация",
+   "is_interactive": true
+  },
+  "Lock.dc.html": {
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "3 · Блокировка",
+   "is_interactive": true
+  },
+  "Home.dc.html": {
+   "x": 1410,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "4 · Главная",
+   "is_interactive": true
+  },
+  "Operations.dc.html": {
+   "x": 1880,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "5 · Операции",
+   "is_interactive": true
+  },
+  "Add.dc.html": {
+   "x": 2350,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "6 · Новая операция (голос)",
+   "is_interactive": true
+  },
+  "Stats.dc.html": {
+   "x": 2820,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "7 · Статистика",
+   "is_interactive": true
+  },
+  "Profile.dc.html": {
+   "x": 3290,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "8 · Профиль",
+   "is_interactive": true
+  },
+  "HomeKY.dc.html": {
+   "x": 3760,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "9 · Башкы бет (KY)",
+   "is_interactive": true
+  },
+  "Desktop.dc.html": {
+   "x": 0,
+   "y": 1300,
+   "w": 1440,
+   "h": 900,
+   "title": "Компьютер · Главная",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Admin.dc.html": {
+   "x": 1560,
+   "y": 1300,
+   "w": 1440,
+   "h": 900,
+   "title": "Админ · Пользователи",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "TopBar.dc.html": {
+   "x": 0,
+   "y": 2650,
+   "w": 390,
+   "h": 60,
+   "title": "Компонент · Верхняя панель",
+   "is_interactive": true
+  },
+  "TabBar.dc.html": {
+   "x": 470,
+   "y": 2650,
+   "w": 390,
+   "h": 84,
+   "title": "Компонент · Нижняя навигация",
+   "is_interactive": true
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "Register.dc.html",
+  "Lock.dc.html",
+  "Home.dc.html",
+  "Operations.dc.html",
+  "Add.dc.html",
+  "Stats.dc.html",
+  "Profile.dc.html",
+  "HomeKY.dc.html",
+  "Desktop.dc.html",
+  "Admin.dc.html",
+  "TopBar.dc.html",
+  "TabBar.dc.html"
+ ],
+ "notes": {
+  "t1": {
+   "x": 0,
+   "y": -300,
+   "text": "Телефон · Android и iPhone",
+   "kind": "title1",
+   "maxW": 4150
+  },
+  "t2": {
+   "x": 0,
+   "y": 1000,
+   "text": "Компьютер и админ-панель",
+   "kind": "title1",
+   "maxW": 3000
+  },
+  "t3": {
+   "x": 0,
+   "y": 2350,
+   "text": "Компоненты",
+   "kind": "title1",
+   "maxW": 1200
+  },
+  "s1": {
+   "x": 4300,
+   "y": 0,
+   "w": 300,
+   "fill": "green",
+   "text": "Как смотреть: выберите экран «1 · Вход» и нажмите Play. Всё кликается: Войти → Главная, нижнее меню, «+» и микрофон → новая операция, профиль → язык, блокировка, выход."
+  }
+ },
+ "designSystems": []
+}
