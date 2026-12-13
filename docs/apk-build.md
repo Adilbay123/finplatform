@@ -9,7 +9,7 @@ APK собирается из того же React-кода через Capacitor.
 ## Вариант А. GitHub Actions (без Android Studio)
 
 1. Загрузите проект на GitHub (см. `docs/install.md`, раздел 5).
-2. В репозитории: **Settings → Secrets and variables → Actions → New repository secret** — добавьте `VITE_SUPABASE_URL` и `VITE_SUPABASE_PUBLISHABLE_KEY` (и при наличии `VITE_API_URL`).
+2. Адрес Supabase и публичный ключ уже лежат в `frontend/.env.production` — сборка возьмёт их оттуда.
 3. **Actions → «Сборка Android APK» → Run workflow**.
 4. Через 5–10 минут откройте запуск → **Artifacts → FinPlatform-apk** → скачайте архив с `FinPlatform.apk`.
 

@@ -30,11 +30,7 @@ jobs:
 
       - name: Сборка веб-части
         working-directory: frontend
-        env:
-          # Добавьте в Settings → Secrets and variables → Actions
-          VITE_SUPABASE_URL: ${{ secrets.VITE_SUPABASE_URL }}
-          VITE_SUPABASE_PUBLISHABLE_KEY: ${{ secrets.VITE_SUPABASE_PUBLISHABLE_KEY }}
-          VITE_API_URL: ${{ secrets.VITE_API_URL }}
+        # Адрес и публичный ключ Supabase берутся из frontend/.env.production
         run: |
           npm ci
           npm run build
