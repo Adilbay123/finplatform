@@ -1,0 +1,56 @@
+# Сборка Android APK в облаке GitHub (бесплатно для публичных и в пределах лимита для приватных репозиториев).
+# Запуск: вкладка Actions → «Сборка Android APK» → Run workflow, либо автоматически при push в main.
+# Готовый файл: Actions → последний запуск → Artifacts → FinPlatform-apk.
+name: Сборка Android APK
+
+on:
+  push:
+    branches: [main]
+    paths: ['frontend/**', 'android/**', '.github/workflows/android-apk.yml']
+  workflow_dispatch:
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - uses: android-actions/setup-android@v3
+
+      - name: Сборка веб-части
+        working-directory: frontend
+        env:
+          # Добавьте в Settings → Secrets and variables → Actions
+          VITE_SUPABASE_URL: ${{ secrets.VITE_SUPABASE_URL }}
+          VITE_SUPABASE_PUBLISHABLE_KEY: ${{ secrets.VITE_SUPABASE_PUBLISHABLE_KEY }}
+          VITE_API_URL: ${{ secrets.VITE_API_URL }}
+        run: |
+          npm ci
+          npm run build
+          npx cap sync android
+
+      - name: Сборка APK
+        working-directory: android
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleDebug --no-daemon
+
+      - name: Переименование файла
+        run: cp android/app/build/outputs/apk/debug/app-debug.apk FinPlatform.apk
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: FinPlatform-apk
+          path: FinPlatform.apk
+          retention-days: 30

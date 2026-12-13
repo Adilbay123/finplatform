@@ -1,0 +1,52 @@
+/* Зелёно-белая тема. Токены синхронизированы с Figma: коллекции «Theme · Light» и «Theme · Dark».
+   Значения — каналы RGB, чтобы Tailwind мог добавлять прозрачность. */
+:root {
+  --color-bg-app: 244 249 246;
+  --color-bg-surface: 255 255 255;
+  --color-bg-subtle: 239 246 242;
+  --color-bg-brand: 5 150 105;
+  --color-bg-brand-subtle: 236 253 245;
+  --color-bg-success-subtle: 236 253 243;
+  --color-bg-danger-subtle: 254 242 242;
+  --color-bg-warning-subtle: 255 251 235;
+  --color-text-primary: 15 23 42;
+  --color-text-secondary: 100 116 139;
+  --color-text-on-brand: 255 255 255;
+  --color-text-brand: 4 120 87;
+  --color-status-success: 22 163 74;
+  --color-status-danger: 220 38 38;
+  --color-status-warning: 217 119 6;
+  --color-border-default: 223 234 228;
+  --color-border-strong: 196 213 204;
+  --color-border-focus: 16 185 129;
+  --color-chart-1: 16 185 129;
+  --color-chart-2: 14 165 164;
+  --color-chart-3: 124 92 252;
+  --color-chart-4: 217 119 6;
+  color-scheme: light;
+}
+.dark {
+  --color-bg-app: 10 20 16;
+  --color-bg-surface: 15 28 23;
+  --color-bg-subtle: 26 43 36;
+  --color-bg-brand: 16 185 129;
+  --color-bg-brand-subtle: 11 42 31;
+  --color-bg-success-subtle: 15 46 31;
+  --color-bg-danger-subtle: 59 20 20;
+  --color-bg-warning-subtle: 58 42 10;
+  --color-text-primary: 248 250 252;
+  --color-text-secondary: 143 168 157;
+  --color-text-on-brand: 255 255 255;
+  --color-text-brand: 52 211 153;
+  --color-status-success: 52 211 153;
+  --color-status-danger: 248 113 113;
+  --color-status-warning: 251 191 36;
+  --color-border-default: 38 57 47;
+  --color-border-strong: 53 80 70;
+  --color-border-focus: 52 211 153;
+  --color-chart-1: 52 211 153;
+  --color-chart-2: 14 165 164;
+  --color-chart-3: 124 92 252;
+  --color-chart-4: 251 191 36;
+  color-scheme: dark;
+}
